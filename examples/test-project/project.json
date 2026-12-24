@@ -1,0 +1,39 @@
+{
+  "ambience_file": "",
+  "ambience_volume": 0.3,
+  "audio_sample_rate": 48000,
+  "beat_duck": true,
+  "beat_points": [
+    2.5,
+    5.5
+  ],
+  "bgm_file": "assets/bgm-test-synth.wav",
+  "bgm_volume": 0.3,
+  "crf": 19,
+  "encoder": "auto",
+  "fps": 60,
+  "height": 1280,
+  "loudnorm": true,
+  "loudnorm_i": -16.0,
+  "loudnorm_lra": 11.0,
+  "loudnorm_tp": -1.5,
+  "name": "example-project",
+  "output_name": "output.mp4",
+  "preset": "medium",
+  "sfx": [
+    {
+      "at": 5.5,
+      "file": "assets/sfx-ding-synth.wav",
+      "volume": 0.8
+    }
+  ],
+  "snap_to_beats": false,
+  "storyboard": "storyboard.csv",
+  "subtitle_file": "subtitles.srt",
+  "subtitle_font": "Noto Sans CJK SC",
+  "subtitle_font_size": 30,
+  "subtitle_margin_v": 80,
+  "subtitle_mode": "burn",
+  "width": 720,
+  "work_dir_name": "_vae_work"
+}

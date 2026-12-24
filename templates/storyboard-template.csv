@@ -1,0 +1,4 @@
+shot_id,order,file,start,end,duration,transition,transition_duration,subtitle_text,notes
+01,1,assets/01.mp4,0,6,,cut,0.5,这里填本镜字幕（可空）,备注
+02,2,assets/02.mp4,0,6,,fade,0.5,第二镜字幕,转场写进入本镜的方式
+03,3,assets/03.mp4,1.5,,8,fadeblack,0.8,,end与duration二选一

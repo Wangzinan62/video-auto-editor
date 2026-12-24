@@ -1,0 +1,4 @@
+shot_id,order,file,start,end,duration,transition,transition_duration,subtitle_text,notes
+01,1,assets/01.mp4,0.0,3.0,,cut,0.5,,Place your own clip at assets/01.mp4
+02,2,assets/02.mp4,0.0,3.0,,fade,0.5,,Fade-in transition example
+03,3,assets/03.mp4,1.0,4.0,,cut,0.5,,Trim 1-4s example

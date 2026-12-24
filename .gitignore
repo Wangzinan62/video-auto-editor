@@ -1,0 +1,19 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.DS_Store
+Thumbs.db
+# generated project outputs
+output/
+logs/
+_vae_work/
+export/
+*.log
+storyboard.csv.bak-*
+# media (keep the repo light; example clips are user-supplied)
+*.mp4
+*.mov
+*.mkv
+*.webm
+!examples/**/*.wav
